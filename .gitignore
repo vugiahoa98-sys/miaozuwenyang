@@ -1,0 +1,6 @@
+.pai/
+.temp/
+dist/
+node_modules/
+*.log
+*.pdf

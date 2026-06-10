@@ -1,0 +1,44 @@
+[
+  {
+    "id": "butterfly_001",
+    "page": 12,
+    "original": "original/butterfly_001.png",
+    "thumbnail": "thumbnails/butterfly_001.jpg",
+    "crop": "crops/butterfly_001_main.jpg"
+  },
+  {
+    "id": "drum_001",
+    "page": 21,
+    "original": "original/drum_001.png",
+    "thumbnail": "thumbnails/drum_001.jpg",
+    "crop": "crops/drum_001_main.jpg"
+  },
+  {
+    "id": "flower_001",
+    "page": 27,
+    "original": "original/flower_001.png",
+    "thumbnail": "thumbnails/flower_001.jpg",
+    "crop": "crops/flower_001_main.jpg"
+  },
+  {
+    "id": "geo_001",
+    "page": 35,
+    "original": "original/geo_001.png",
+    "thumbnail": "thumbnails/geo_001.jpg",
+    "crop": "crops/geo_001_main.jpg"
+  },
+  {
+    "id": "silver_001",
+    "page": 41,
+    "original": "original/silver_001.png",
+    "thumbnail": "thumbnails/silver_001.jpg",
+    "crop": "crops/silver_001_main.jpg"
+  },
+  {
+    "id": "combo_001",
+    "page": 48,
+    "original": "original/combo_001.png",
+    "thumbnail": "thumbnails/combo_001.jpg",
+    "crop": "crops/combo_001_main.jpg"
+  }
+]

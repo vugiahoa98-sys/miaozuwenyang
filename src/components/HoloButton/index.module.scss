@@ -1,0 +1,8 @@
+﻿@use '@/styles/variables.scss' as *;
+.button { @include button-reset; width: 100%; min-width: 220rpx; height: $button-height-md; border-radius: $radius-button; border: 1rpx solid transparent; padding: 0 28rpx; backdrop-filter: blur(18rpx); transition: all $transition-base; &:active { opacity: 0.92; transform: scale(0.98); } }
+.primary { background: linear-gradient(135deg, rgba(133, 128, 255, 0.96) 0%, rgba(93, 205, 255, 0.9) 100%); border-color: rgba(255, 255, 255, 0.18); }
+.secondary { background: rgba(14, 20, 41, 0.82); border-color: rgba(144, 166, 255, 0.24); }
+.ghost { background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.14); }
+.textGroup { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4rpx; }
+.label { color: $color-text-white; font-size: $font-size-md; font-weight: $font-weight-semibold; white-space: nowrap; }
+.subLabel { color: rgba(255, 255, 255, 0.72); font-size: $font-size-xs; white-space: nowrap; }

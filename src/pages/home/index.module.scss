@@ -1,0 +1,18 @@
+﻿@use '@/styles/variables.scss' as *;
+.page { min-height: 100vh; }
+.container { padding: 24rpx $page-padding 40rpx; display: flex; flex-direction: column; gap: 24rpx; }
+.hero { position: relative; width: 100%; max-width: $max-content-width; min-height: 620rpx; border-radius: 36rpx; overflow: hidden; background: linear-gradient(180deg, rgba(8, 13, 31, 0.12) 0%, rgba(7, 11, 26, 0.94) 100%), url('../../assets/ui/A1.png') center top / cover no-repeat; border: 1rpx solid rgba(255, 255, 255, 0.12); box-shadow: $shadow-popup; }
+.heroMask { position: absolute; inset: 0; background: radial-gradient(circle at top right, rgba(102, 217, 255, 0.24), transparent 32%); }
+.heroContent { position: relative; z-index: 1; display: flex; flex-direction: column; justify-content: flex-end; min-height: 620rpx; padding: 40rpx 32rpx; gap: 18rpx; }
+.kicker { font-size: $font-size-xs; letter-spacing: 4rpx; color: rgba(164, 207, 255, 0.88); }
+.title { font-size: 48rpx; font-weight: $font-weight-bold; color: $color-text-white; }
+.subtitle,.taskText,.storyText,.featureText { font-size: $font-size-sm; color: rgba(255, 255, 255, 0.78); line-height: $line-height-loose; }
+.heroStats { display: flex; gap: 16rpx; margin-top: 10rpx; }
+.statChip { flex: 1; min-height: 108rpx; border-radius: 24rpx; background: rgba(7, 11, 26, 0.56); border: 1rpx solid rgba(255, 255, 255, 0.1); backdrop-filter: blur(16rpx); display: flex; flex-direction: column; justify-content: center; padding: 0 20rpx; }
+.statValue { font-size: 34rpx; font-weight: $font-weight-semibold; color: $color-text-white; }
+.statLabel { font-size: 22rpx; color: rgba(255, 255, 255, 0.66); }
+.taskList,.featureGrid,.actionRow,.singleAction { display: flex; flex-direction: column; gap: 16rpx; }
+.taskItem { display: flex; align-items: center; gap: 16rpx; min-height: 88rpx; padding: 0 20rpx; border-radius: 22rpx; background: rgba(255, 255, 255, 0.04); border: 1rpx solid rgba(255, 255, 255, 0.06); }
+.taskIndex { width: 56rpx; height: 56rpx; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: $color-text-white; background: rgba(111, 107, 255, 0.4); font-size: $font-size-xs; font-weight: $font-weight-semibold; }
+.featureCard { min-height: 148rpx; border-radius: 24rpx; padding: 24rpx; background: linear-gradient(180deg, rgba(111, 107, 255, 0.12) 0%, rgba(255, 255, 255, 0.03) 100%); border: 1rpx solid rgba(255, 255, 255, 0.08); display: flex; flex-direction: column; gap: 12rpx; }
+.featureTitle { font-size: 30rpx; font-weight: $font-weight-semibold; color: $color-text-primary; }

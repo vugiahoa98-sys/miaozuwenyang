@@ -1,0 +1,8 @@
+﻿@use '@/styles/variables.scss' as *;
+.card { width: 100%; max-width: $max-content-width; background: rgba(12, 18, 37, 0.8); border: 1rpx solid rgba(154, 168, 255, 0.14); border-radius: 28rpx; padding: 28rpx; box-shadow: $shadow-float; backdrop-filter: blur(18rpx); }
+.header { display: flex; align-items: flex-start; justify-content: space-between; gap: $spacing-md; margin-bottom: $spacing-md; }
+.titleBlock { display: flex; flex-direction: column; gap: 6rpx; min-width: 0; }
+.title { font-size: 32rpx; font-weight: $font-weight-semibold; color: $color-text-primary; }
+.subtitle { font-size: $font-size-sm; color: $color-text-tertiary; }
+.extra { flex-shrink: 0; }
+.content { display: flex; flex-direction: column; gap: $spacing-md; }

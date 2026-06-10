@@ -1,0 +1,11 @@
+﻿@use '@/styles/variables.scss' as *;
+.page { min-height: 100vh; }
+.container { padding: 24rpx $page-padding 40rpx; display: flex; flex-direction: column; gap: 24rpx; }
+.hero { width: 100%; max-width: $max-content-width; min-height: 320rpx; border-radius: 32rpx; overflow: hidden; background: linear-gradient(180deg, rgba(7, 11, 26, 0.18) 0%, rgba(7, 11, 26, 0.92) 100%), url('../../assets/ui/A2.png') center top / cover no-repeat; border: 1rpx solid rgba(255, 255, 255, 0.1); }
+.heroContent { min-height: 320rpx; display: flex; flex-direction: column; justify-content: flex-end; gap: 10rpx; padding: 32rpx; }
+.heroTitle,.feedbackTitle { font-size: 40rpx; font-weight: $font-weight-bold; color: $color-text-white; }
+.heroSubtitle,.text,.optionState { font-size: $font-size-sm; color: $color-text-secondary; line-height: $line-height-loose; }
+.optionList,.actionRow { display: flex; flex-direction: column; gap: 16rpx; }
+.optionItem { min-height: 88rpx; border-radius: 24rpx; padding: 18rpx 24rpx; background: rgba(255, 255, 255, 0.04); border: 1rpx solid rgba(255, 255, 255, 0.08); display: flex; align-items: center; justify-content: space-between; gap: 16rpx; }
+.optionText { font-size: $font-size-md; color: $color-text-primary; }
+.feedbackBox { display: flex; flex-direction: column; gap: 16rpx; border-radius: 24rpx; padding: 24rpx; background: rgba(102, 217, 255, 0.08); border: 1rpx solid rgba(102, 217, 255, 0.2); }
