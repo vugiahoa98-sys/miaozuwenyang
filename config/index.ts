@@ -3,8 +3,16 @@ import TsconfigPathsPlugin from 'tsconfig-paths-webpack-plugin';
 import devConfig from './dev';
 import prodConfig from './prod';
 import vitePluginImp from 'vite-plugin-imp';
+
+const normalizeBasePath = (value?: string) => {
+  if (!value || value === '/') return '/'
+  return value.endsWith('/') ? value : `${value}/`
+}
+
 // https://taro-docs.jd.com/docs/next/config#defineconfig-辅助函数
 export default defineConfig<'webpack5'>(async (merge, { command, mode }) => {
+  const basePath = normalizeBasePath(process.env.TARO_APP_BASE_PATH)
+  const h5PublicPath = process.env.TARO_APP_CDN_BASE_URL || basePath
   const baseConfig: UserConfigExport<'webpack5'> = {
     projectName: 'taro_template',
     date: '2025-12-10',
@@ -18,7 +26,14 @@ export default defineConfig<'webpack5'>(async (merge, { command, mode }) => {
     sourceRoot: 'src',
     outputRoot: process.env.TARO_OUTPUT_DIR || 'dist',
     plugins: ['@tarojs/plugin-html'],
-    defineConstants: {},
+    defineConstants: {
+      'process.env.TARO_APP_STAGE': JSON.stringify(process.env.TARO_APP_STAGE || 'local'),
+      'process.env.TARO_APP_API_BASE_URL': JSON.stringify(process.env.TARO_APP_API_BASE_URL || 'http://127.0.0.1:10086'),
+      'process.env.TARO_APP_SITE_URL': JSON.stringify(process.env.TARO_APP_SITE_URL || 'http://127.0.0.1:8080'),
+      'process.env.TARO_APP_CDN_BASE_URL': JSON.stringify(process.env.TARO_APP_CDN_BASE_URL || ''),
+      'process.env.TARO_APP_BASE_PATH': JSON.stringify(basePath),
+      'process.env.TARO_APP_ENABLE_ANALYTICS': JSON.stringify(process.env.TARO_APP_ENABLE_ANALYTICS || 'false')
+    },
     copy: {
       patterns: [],
       options: {},
@@ -54,7 +69,7 @@ export default defineConfig<'webpack5'>(async (merge, { command, mode }) => {
       },
     },
     h5: {
-      publicPath: '/',
+      publicPath: h5PublicPath,
       staticDirectory: 'static',
       output: {
         filename: 'js/[name].[hash:8].js',

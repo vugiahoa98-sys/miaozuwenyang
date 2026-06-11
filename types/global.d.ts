@@ -23,5 +23,22 @@ declare namespace NodeJS {
      * @see https://taro-docs.jd.com/docs/next/env-mode-config#特殊环境变量-taro_app_id
      */
     TARO_APP_ID: string
+    TARO_APP_STAGE?: 'local' | 'staging' | 'production'
+    TARO_APP_API_BASE_URL?: string
+    TARO_APP_SITE_URL?: string
+    TARO_APP_CDN_BASE_URL?: string
+    TARO_APP_BASE_PATH?: string
+    TARO_APP_ENABLE_ANALYTICS?: 'true' | 'false'
+  }
+}
+
+interface Window {
+  __CYBER_MIAO_RUNTIME_CONFIG__?: {
+    stage?: 'local' | 'staging' | 'production'
+    apiBaseUrl?: string
+    siteUrl?: string
+    cdnBaseUrl?: string
+    basePath?: string
+    enableAnalytics?: boolean
   }
 }
